@@ -1,0 +1,54 @@
+# Entornos y configuración privada
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.aws/
+.agents/
+.codex/
+credentials*.json
+
+# Python, herramientas y sistema
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.log
+tmp/
+
+# Sólo las guías de estas carpetas se versionan por defecto
+/data/*
+!/data/README.md
+/models/*
+!/models/README.md
+
+# Salidas locales; publicar sólo resultados revisados y autorizados
+/reports/local/
+/reports/figures/generated/
+/outputs/
+/runs/
+/wandb/
+/mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+*.pickle

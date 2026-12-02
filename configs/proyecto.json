@@ -1,0 +1,19 @@
+{
+  "estado": "protocolo_propuesto_sin_implementacion",
+  "cultivo_inicial": "trigo",
+  "masas_nominales_g": [50, 100],
+  "objetivo": "porcentaje_en_masa_de_componentes_definidos",
+  "rango_objetivo_porcentaje": [0, 100],
+  "usar_masa_total_medida": true,
+  "categorias_definitivas": null,
+  "semilla_propuesta": 42,
+  "particiones_propuestas": {
+    "unidad": "muestra_fisica_con_agrupacion_por_lote_o_sesion_si_corresponde",
+    "entrenamiento": 0.6,
+    "validacion": 0.2,
+    "prueba": 0.2
+  },
+  "metodos_propuestos": ["mediana_entrenamiento", "proporcion_area", "segmentacion_xgboost", "cnn_regresion"],
+  "metrica_principal": "mae_puntos_porcentuales",
+  "descuentos_comerciales": "pendientes_de_definir_y_validar"
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si utiliza este trabajo académico, cite este repositorio e indique el commit consultado."
+title: "Agricultura Digital: estimación de masa de defectos y materias extrañas mediante visión por computadora"
+type: software
+authors:
+  - family-names: "Cardozo"
+    given-names: "Emmanuel"
+abstract: "Prototipo académico propuesto para estimar masa y porcentaje en masa de componentes de interés en muestras de granos de 50 g o 100 g. Trabajo Integrador de Agricultura Digital de la Maestría en Inteligencia Artificial de FIUBA."
+keywords:
+  - agricultura digital
+  - visión por computadora
+  - granos
+  - estimación de masa
+  - FIUBA

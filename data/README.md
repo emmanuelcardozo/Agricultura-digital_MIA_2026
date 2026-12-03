@@ -7,7 +7,7 @@ Git ignora el contenido de esta carpeta salvo esta guía. Crear las subcarpetas 
 - `processed/`: entradas preparadas para modelado.
 - `metadata/`: inventario, pesajes, particiones, exclusiones y auditoría de licencia.
 
-No hay datos descargados ni mediciones de referencia incorporadas en esta versión. Los archivos locales deben contar con respaldo independiente: Git no respalda lo que está ignorado.
+La copia local actual está en `Wheat_images_with_impurity/`; la auditoría y las particiones congeladas están en `manifests/`. Estas carpetas están ignoradas por Git y deben copiarse por separado a Colab. Consultar [docs/training.md](../docs/training.md) para los hallazgos reales. Los archivos locales deben contar con respaldo independiente: Git no respalda lo que está ignorado.
 
 ## Registros mínimos
 

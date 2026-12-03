@@ -1,0 +1,15 @@
+objective: reg:squarederror
+n_estimators: 500
+max_depth: 4
+learning_rate: 0.03
+subsample: 0.8
+colsample_bytree: 0.8
+reg_alpha: 0.1
+reg_lambda: 1.0
+random_state: 42
+eval_metric: mae
+tree_method: hist
+n_jobs: 2
+early_stopping_rounds: 30
+# Deliberately small, selected only using validation MAE.
+candidate_depths: [3, 4]

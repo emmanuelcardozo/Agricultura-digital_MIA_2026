@@ -3,7 +3,15 @@
 Trabajo Integrador de **Agricultura Digital**, **Maestría en Inteligencia Artificial de la Facultad de Ingeniería de la Universidad de Buenos Aires (FIUBA)**.
 
 **Autor:** Esp. Ing. Emmanuel Cardozo  
-**Estado:** propuesta y estructura inicial; adquisición y auditoría de datos, implementación y evaluación pendientes.
+**Estado:** flujo de entrenamiento e inferencia implementado y probado con datos sintéticos; entrenamiento real en Colab y validación experimental pendientes.
+
+## Entrenamiento e implementación actual
+
+Leer [docs/training.md](docs/training.md) para la auditoría real, limitaciones, instalación, comandos y procedimiento de Colab. Los módulos Python están en **`src/`**, los comandos en **`scripts/`** y los notebooks son [01_train_unet.ipynb](notebooks/01_train_unet.ipynb) y [02_train_xgboost.ipynb](notebooks/02_train_xgboost.ipynb).
+
+Se implementaron mediana, U-Net + área y U-Net + XGBoost con tres folds OOF agrupados, exportación ZIP e inferencia/evaluación CPU. El alcance vigente de `TRAINING_PLAN.md` posterga la CNN directa mencionada en la propuesta original que se describe más abajo.
+
+La copia local contiene 800 imágenes; 797 registros pasaron la auditoría y quedaron en particiones congeladas 477/160/160. No hay referencias cerca de los límites comerciales propuestos ni metadatos que demuestren independencia física. No hay modelos entrenados reales ni métricas científicas disponibles.
 
 ## Problema
 
@@ -101,7 +109,7 @@ Con varias vistas se agregan las predicciones por muestra según una regla fijad
 4. Implementar el flujo indicado en `src/README.md`, seleccionar el entorno y fijar las versiones de dependencias efectivamente utilizadas.
 5. Registrar cada ejecución con [docs/experiment-template.md](docs/experiment-template.md).
 
-Se prevé implementar en Python. **Esta versión contiene la estructura y la documentación, sin scripts de entrenamiento ni dependencias instalables.** Los comandos de ejecución se incorporarán junto con la implementación verificada.
+La implementación Python y las dependencias están disponibles; seguir [docs/training.md](docs/training.md). Las secciones de propuesta conservan el contexto histórico, mientras que `TRAINING_PLAN.md` define el alcance implementado actual.
 
 ## Subir a GitHub
 

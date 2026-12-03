@@ -1,0 +1,18 @@
+data_root: data/Wheat_images_with_impurity
+images: train/images
+masks: train/masks
+rates: train/impurity_rate
+rate_units: fraction
+rate_evidence: https://www.mdpi.com/2077-0472/16/5/578#sec2dot1-agriculture-16-00578
+seed: 42
+# Optional CSV: sample_id,group_id. Group all related views/sessions/lots together.
+groups_csv: null
+# Confirmed dominant interior RGB colors of annotated polygons; audit rechecks all files.
+classes:
+  - {id: 0, name: Background, color: [0, 0, 0], role: background}
+  - {id: 1, name: Wheat, color: [70, 70, 70], role: wheat}
+  - {id: 2, name: Straw, color: [128, 64, 128], role: impurity}
+  - {id: 3, name: Wheat_Bran, color: [244, 35, 232], role: impurity}
+  - {id: 4, name: Weed, color: [102, 102, 156], role: impurity}
+  - {id: 5, name: Gravel, color: [190, 153, 153], role: impurity}
+  - {id: 6, name: Glass, color: [153, 153, 153], role: impurity}

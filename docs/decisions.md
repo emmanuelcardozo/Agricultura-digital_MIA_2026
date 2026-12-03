@@ -1,5 +1,18 @@
 # Registro de decisiones
 
+## D004 - Flujo TRAINING_PLAN implementado (2026-12-02)
+
+- Implementar mediana, U-Net + área y U-Net + XGBoost; posponer CNN directa conforme al alcance del plan actual.
+- Usar la estructura existente src/, scripts/, configs/ y notebooks/; Colab consume exactamente los mismos módulos que la inferencia local.
+- Referencia: tasas TXT del dataset SNTP, convertidas de fracción a porcentaje según el método gravimétrico documentado por los autores. Las masas originales individuales no están disponibles.
+- Mantener clases originales y verificar colores con anotaciones; excluir 3 anotaciones con formas no poligonales para revisión.
+- Congelar 477/160/160 registros válidos, semilla 42, y 3 folds agrupados internos. Ningún test participa de selección. OOF usa épocas fijas, sin validar sobre su retenido.
+- Sin IDs físicos, usar hashes por imagen como grupos y declarar independencia no verificada. No confundir deduplicación exacta con independencia.
+- No presentar aptitud comercial: no hay muestras cerca de los umbrales propuestos y todos los porcentajes válidos superan 1,50%.
+- Licencia y versión del dataset, revisión visual completa e independencia física siguen pendientes. No redistribuir datos/manifiestos automáticamente.
+- No ejecutar entrenamiento real local, commits ni pushes. Pruebas CPU sintéticas permitidas por el plan.
+- Procedimiento, detalles y limitaciones: [training.md](training.md).
+
 ## D001 - Alcance inicial del repositorio
 
 - Estado: adoptada para la estructura inicial.

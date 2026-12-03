@@ -52,3 +52,6 @@ tmp/
 *.joblib
 *.pkl
 *.pickle
+*.zip
+kaggle.json
+*.parquet

@@ -1,0 +1,15 @@
+# Preserve the PyTorch/CUDA installation already provided by the Colab runtime.
+# U-Net inference still requires that working PyTorch installation.
+numpy>=1.26,<2; python_version < "3.13"
+numpy>=2.1,<2.5; python_version >= "3.13"
+Pillow>=10,<12
+opencv-python-headless>=4.9,<4.12; python_version < "3.13"
+opencv-python-headless>=4.12,<6; python_version >= "3.13"
+pandas>=2.2,<3
+scikit-learn>=1.4,<2
+scikit-image>=0.23,<1
+xgboost>=2.1,<4
+PyYAML>=6,<7
+matplotlib>=3.8,<4
+pyarrow>=16,<25
+tqdm>=4.66,<5

@@ -1,0 +1,10 @@
+thresholds: [0.20, 0.80, 1.50]
+threshold_status: provisional_not_verified_regulation
+aggregation: mean
+bootstrap_samples: 1000
+seed: 42
+boundary_windows: [0.10, 0.20]
+concentration_bins: [0, 0.2, 0.8, 1.5, 5, 20, 50, 100]
+manual_review_margin_pp: null
+concordance_minimum: 97
+concordance_desirable: 98
